@@ -47,4 +47,48 @@ astha-portfolio-vite-react/
 │   ├── pages/                 # WelcomeHome & Level 01–05 screens
 │   ├── App.jsx
 │   ├── index.css
-│
+│   └── main.jsx
+├── index.html
+├── tailwind.config.js
+├── vite.config.js
+└── package.json
+```
+
+---
+## Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/astha2405/Portfolio.git
+   cd Portfolio
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open the local URL shown in your terminal (default: `http://localhost:5173`).
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+---
+
+## Customization
+
+* **Update content:** Edit `src/data/portfolioData.js` to change contact details, skills, project descriptions, or certificates.
+* **Resume & images:** Place your resume and images inside the `public/` folder and reference them with root paths (e.g., `/Astha_Sachan_Resume.docx` or `/certificates/aws-ml.png`).
+
+---
+
+## Contact
+
+* **Name:** Astha Sachan
+* **GitHub:** [github.com/astha2405](https://github.com/astha2405)
+* **LinkedIn:** [linkedin.com/in/astha-sachan-8aa957362](https://linkedin.com/in/astha-sachan-8aa957362)
