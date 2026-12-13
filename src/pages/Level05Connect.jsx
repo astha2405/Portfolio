@@ -6,7 +6,9 @@ import { CONTACT_CONFIG } from '../data/portfolioData';
 export default function Level05Connect() {
   const { startLevelTransition, showNavToast, handleResumeDownload } = usePortfolio();
 
-  const mailHref = CONTACT_CONFIG.email ? `mailto:${CONTACT_CONFIG.email}` : '#contact-terminal';
+  const mailHref = CONTACT_CONFIG.email
+  ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(CONTACT_CONFIG.email)}`
+  : '#contact-terminal';
   const linkedinText = CONTACT_CONFIG.linkedinUrl.replace(/^https?:\/\//, '');
   const githubText = CONTACT_CONFIG.githubUrl.replace(/^https?:\/\//, '');
 
@@ -177,9 +179,11 @@ export default function Level05Connect() {
                 </div>
               </div>
 
-              <a
-                href={mailHref}
-                onClick={(e) => handleContactClick(e, 'email')}
+            <a
+                  href={mailHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => handleContactClick(e, 'email')}
                 className="bg-surface-inset border border-border-subtle hover:border-pixel-green rounded-sm p-gutter-md flex items-center gap-gutter-md transition-colors duration-button-snap"
               >
                 <span className="material-symbols-outlined text-pixel-green text-[22px]" aria-hidden="true">
@@ -295,6 +299,8 @@ export default function Level05Connect() {
 
             <a
               href={mailHref}
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={(e) => handleContactClick(e, 'email')}
               className="h-full bg-surface-panel border-2 border-electric-purple hover:border-neon-pink rounded-sm p-gutter-lg retro-card-hover flex flex-col justify-between gap-gutter-md"
             >
